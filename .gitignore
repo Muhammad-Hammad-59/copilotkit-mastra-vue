@@ -1,0 +1,29 @@
+# secrets
+.env
+.env.*
+!.env.example
+*.env
+*.env.txt
+# deps / builds
+node_modules/
+dist/
+.venv/
+__pycache__/
+*.pyc
+# recordings and scratch (clips live in CI artifacts and 3-output/<date>/deliver/, not git)
+*.webm
+*.mp4
+autorecorder/videos/
+autorecorder/test-results/
+logs/
+*.log
+tmp/
+*.db
+*.db-*
+# recorder / pipeline run output
+runs/
+drift/
+
+# generated after install by autorecorder/scripts/write-versions.mjs
+my-copilot-app/VERSIONS.md
+out/

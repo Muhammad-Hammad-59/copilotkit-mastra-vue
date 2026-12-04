@@ -1,0 +1,449 @@
+{
+ "framework": "Mastra",
+ "ui": "vue",
+ "repo": "copilotkit-mastra-vue",
+ "docBase": "https://docs.copilotkit.ai/vue/mastra/",
+ "versions": {
+  "@copilotkit/vue": "1.91.0",
+  "@copilotkit/runtime": "1.91.0",
+  "@ag-ui/mastra": "2.1.0",
+  "@mastra/core": "1.87.0",
+  "@mastra/memory": "1.42.0",
+  "@mastra/libsql": "1.33.0"
+ },
+ "testedContext": {
+  "os": "Microsoft Windows 10 Home",
+  "packageManager": "npm 11.20.0 (Node 26.13.1)"
+ },
+ "pages": [
+  {
+   "id": "quickstart",
+   "label": "Quickstart",
+   "kind": "quickstart",
+   "group": null,
+   "child": false,
+   "docPath": "",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    4
+   ],
+   "notes": [
+    "Team status doc (Mastra → Vue Guides): Quickstart → Vue ✅. Only BuiltInAgent, no Mastra agent (minor note #4)."
+   ],
+   "links": []
+  },
+  {
+   "id": "build-with-agents",
+   "label": "Build with agents",
+   "kind": "guide",
+   "group": null,
+   "child": false,
+   "docPath": "build-with-agents",
+   "reachable": "sidebar",
+   "status": "N/A",
+   "findings": [],
+   "notes": [
+    "Not covered by the team status doc (Mastra → Vue Guides): not tested. No route built."
+   ],
+   "links": []
+  },
+  {
+   "id": "prebuilt-components",
+   "label": "Prebuilt Components",
+   "kind": "guide",
+   "group": "Chat",
+   "child": true,
+   "docPath": "prebuilt-components",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    10
+   ],
+   "notes": [],
+   "links": []
+  },
+  {
+   "id": "slots",
+   "label": "Slots (Subcomponents)",
+   "kind": "guide",
+   "group": "Custom Look and Feel",
+   "child": true,
+   "docPath": "custom-look-and-feel/slots",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    12
+   ],
+   "notes": [],
+   "links": []
+  },
+  {
+   "id": "headless-ui",
+   "label": "Fully Headless UI",
+   "kind": "guide",
+   "group": "Custom Look and Feel",
+   "child": true,
+   "docPath": "custom-look-and-feel/headless-ui",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "links": []
+  },
+  {
+   "id": "programmatic-control",
+   "label": "Programmatic Control",
+   "kind": "guide",
+   "group": "Custom Look and Feel",
+   "child": true,
+   "docPath": "programmatic-control",
+   "reachable": "none",
+   "status": "N/A",
+   "findings": [],
+   "notes": [
+    "Team doc ✅, but the page is not in the Vue Mastra sidebar or linked from a page: out of scope (QA-RULES §9)."
+   ],
+   "links": []
+  },
+  {
+   "id": "threads-drawer",
+   "label": "Threads Drawer",
+   "kind": "guide",
+   "group": "Threads",
+   "child": true,
+   "docPath": "prebuilt-components/copilot-threads-drawer",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    10
+   ],
+   "notes": [],
+   "links": []
+  },
+  {
+   "id": "headless-threads",
+   "label": "Headless Threads",
+   "kind": "guide",
+   "group": "Threads",
+   "child": true,
+   "docPath": "headless-threads",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    10
+   ],
+   "notes": [],
+   "links": []
+  },
+  {
+   "id": "frontend-tools",
+   "label": "Frontend Tools",
+   "kind": "guide",
+   "group": "Basics",
+   "child": false,
+   "docPath": "frontend-tools",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "links": []
+  },
+  {
+   "id": "tool-based",
+   "label": "Components as Tools",
+   "kind": "guide",
+   "group": "Generative UI",
+   "child": true,
+   "docPath": "generative-ui/tool-based",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "links": []
+  },
+  {
+   "id": "tool-rendering",
+   "label": "Tool Call Rendering",
+   "kind": "guide",
+   "group": "Generative UI",
+   "child": true,
+   "docPath": "generative-ui/tool-rendering",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    5
+   ],
+   "notes": [],
+   "links": []
+  },
+  {
+   "id": "state-rendering",
+   "label": "State Rendering",
+   "kind": "guide",
+   "group": "Generative UI",
+   "child": true,
+   "docPath": "generative-ui/state-rendering",
+   "reachable": "sidebar",
+   "status": "N/A",
+   "findings": [],
+   "notes": [
+    "Not covered by the team status doc (Mastra → Vue Guides): not tested. No route built."
+   ],
+   "links": []
+  },
+  {
+   "id": "mcp-apps",
+   "label": "MCP Apps",
+   "kind": "guide",
+   "group": "Generative UI",
+   "child": true,
+   "docPath": "generative-ui/mcp-apps",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    11
+   ],
+   "notes": [],
+   "links": []
+  },
+  {
+   "id": "shared-state",
+   "label": "Shared State",
+   "kind": "guide",
+   "group": "Shared state",
+   "child": true,
+   "docPath": "shared-state",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    1
+   ],
+   "notes": [
+    "Issue: the UI's state never round-trips: tone \"concise\" isn't in the agent's schema, helpers are never shown (team test)."
+   ],
+   "links": []
+  },
+  {
+   "id": "shared-state-rendering",
+   "label": "Render agent state in your app",
+   "kind": "guide",
+   "group": "Shared state",
+   "child": true,
+   "docPath": "shared-state/rendering-in-app",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    2
+   ],
+   "notes": [
+    "Issue: no agent the page shows or links to writes the canvas's `items`; the item never flips to done (team test)."
+   ],
+   "links": []
+  },
+  {
+   "id": "shared-state-streaming",
+   "label": "State Streaming",
+   "kind": "guide",
+   "group": "Shared state",
+   "child": true,
+   "docPath": "shared-state/streaming",
+   "reachable": "sidebar",
+   "status": "N/A",
+   "findings": [],
+   "notes": [
+    "Not covered by the team status doc (Mastra → Vue Guides): not tested. No route built."
+   ],
+   "links": []
+  },
+  {
+   "id": "shared-state-readonly",
+   "label": "Agent Read-Only Context",
+   "kind": "guide",
+   "group": "Shared state",
+   "child": true,
+   "docPath": "shared-state/agent-readonly",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    3
+   ],
+   "notes": [
+    "Issue: the agent does not answer from the read-only context as documented (team test)."
+   ],
+   "links": []
+  },
+  {
+   "id": "hitl",
+   "label": "HITL Overview",
+   "kind": "guide",
+   "group": "Human-in-the-loop",
+   "child": true,
+   "docPath": "human-in-the-loop",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    8
+   ],
+   "notes": [],
+   "links": []
+  },
+  {
+   "id": "use-interrupt",
+   "label": "Pausing the Agent for Input",
+   "kind": "guide",
+   "group": "Human-in-the-loop",
+   "child": true,
+   "docPath": "human-in-the-loop/useInterrupt",
+   "reachable": "sidebar",
+   "status": "N/A",
+   "findings": [],
+   "notes": [
+    "Not covered by the team status doc (Mastra → Vue Guides): not tested. No route built."
+   ],
+   "links": []
+  },
+  {
+   "id": "headless-interrupts",
+   "label": "Headless Interrupts",
+   "kind": "guide",
+   "group": "Human-in-the-loop",
+   "child": true,
+   "docPath": "human-in-the-loop/headless",
+   "reachable": "sidebar",
+   "status": "N/A",
+   "findings": [],
+   "notes": [
+    "Not covered by the team status doc (Mastra → Vue Guides): not tested. No route built."
+   ],
+   "links": []
+  },
+  {
+   "id": "governed-actions",
+   "label": "Governed Action Approval UI",
+   "kind": "guide",
+   "group": "Human-in-the-loop",
+   "child": true,
+   "docPath": "human-in-the-loop/governed-actions",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    6
+   ],
+   "notes": [
+    "Team status doc (Mastra → Vue Guides): ✅; repeated approval requests eventually end with the Reject button (minor note #6)."
+   ],
+   "links": []
+  },
+  {
+   "id": "webmcp",
+   "label": "WebMCP",
+   "kind": "guide",
+   "group": "Interactivity",
+   "child": false,
+   "docPath": "webmcp",
+   "reachable": "sidebar",
+   "status": "N/A",
+   "findings": [],
+   "notes": [
+    "Not covered by the team status doc (Mastra → Vue Guides): not tested. No route built."
+   ],
+   "links": []
+  },
+  {
+   "id": "threads-import",
+   "label": "Add to Existing Threads",
+   "kind": "guide",
+   "group": "AG-UI Streams",
+   "child": true,
+   "docPath": "threads-import",
+   "reachable": "sidebar",
+   "status": "N/A",
+   "findings": [],
+   "notes": [
+    "Not covered by the team status doc (Mastra → Vue Guides): not tested. No route built."
+   ],
+   "links": []
+  },
+  {
+   "id": "background-tasks",
+   "label": "Background Tasks",
+   "kind": "guide",
+   "group": "Agent capabilities",
+   "child": true,
+   "docPath": "background-tasks",
+   "reachable": "sidebar",
+   "status": "N/A",
+   "findings": [],
+   "notes": [
+    "Not covered by the team status doc (Mastra → Vue Guides): not tested. No route built."
+   ],
+   "links": []
+  },
+  {
+   "id": "subagents",
+   "label": "Sub-agents",
+   "kind": "guide",
+   "group": "Agent capabilities",
+   "child": false,
+   "docPath": "multi-agent/subagents",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    7
+   ],
+   "notes": [
+    "Team status doc (Mastra → Vue Guides): ✅ (\"working\"). No Vue code for the delegation log (minor note #7)."
+   ],
+   "links": []
+  },
+  {
+   "id": "threads-lifecycle",
+   "label": "Thread & History Lifecycle",
+   "kind": "guide",
+   "group": "AG-UI Streams",
+   "child": true,
+   "docPath": "threads-lifecycle",
+   "reachable": "sidebar",
+   "excluded": "Intelligence section of the docs sidebar: out of scope (QA-RULES §9)",
+   "status": "✅",
+   "findings": [],
+   "notes": [
+    "Team doc ✅, but it sits under the sidebar's Intelligence section: out of scope (QA-RULES §9). No route built."
+   ],
+   "links": []
+  },
+  {
+   "id": "inspector",
+   "label": "Inspector",
+   "kind": "guide",
+   "group": "Debugging",
+   "child": true,
+   "docPath": "inspector",
+   "reachable": "sidebar",
+   "excluded": "Backend section of the docs sidebar: out of scope (QA-RULES §9)",
+   "status": "✅",
+   "findings": [],
+   "notes": [
+    "Team doc ✅."
+   ],
+   "links": []
+  },
+  {
+   "id": "vs-code-extension",
+   "label": "VS Code Extension",
+   "kind": "guide",
+   "group": "Debugging",
+   "child": true,
+   "docPath": "vs-code-extension",
+   "reachable": "sidebar",
+   "excluded": "Backend section of the docs sidebar: out of scope (QA-RULES §9)",
+   "status": "N/A",
+   "findings": [],
+   "notes": [
+    "Backend section of the docs sidebar: not tested."
+   ],
+   "links": []
+  }
+ ]
+}
