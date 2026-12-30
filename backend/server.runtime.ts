@@ -15,7 +15,7 @@
  *   /shared-state    default, workspace             -> sharedStateReadWriteAgent (Shared State, Render agent state)
  *   /hitl            default                        -> myAgent ("useHumanInTheLoop: nothing to wire on the agent")
  *   /subagents       default, subagents             -> subagentsSupervisorAgent ("Use `subagents` as the agent ID")
- * Port 8630 (doc: 8200, QA-RULES §4).
+ * Port 8730 (doc: 8200, QA-RULES §4).
  */
 import { createServer } from "node:http";
 import { MastraAgent } from "@ag-ui/mastra";
@@ -101,7 +101,7 @@ const listeners = Object.entries(runtimes)
     listener: createCopilotNodeListener({ runtime, basePath: `${prefix}/api/copilotkit`, cors: true }),
   }));
 
-const port = Number(process.env.PORT ?? 8630); // CHANGED: doc 8200 -> 8630 (QA-RULES §4)
+const port = Number(process.env.PORT ?? 8730); // CHANGED: doc 8200 -> 8730 (QA-RULES §4)
 
 createServer((req, res) => {
   const hit = listeners.find((l) => (req.url ?? "").startsWith(`${l.prefix}/api/copilotkit`));

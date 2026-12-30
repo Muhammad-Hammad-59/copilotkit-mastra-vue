@@ -19,9 +19,9 @@ Every clip is watched by a person before it is uploaded. Never review, score or 
 ## This harness
 
 - Ports (never 3000 / 8000):
-  - **5220**: frontend (Vite; doc: 5173)
-  - **8630**: Copilot Runtime (backend/server.runtime.ts; doc: 8200): the Mastra agents embedded with MastraAgent.getLocalAgents, one CopilotRuntime per path prefix
-  - **8631**: the Vue quickstart's own server.ts (BuiltInAgent; doc: 8200), quickstart route only
+  - **5320**: frontend (Vite; doc: 5173)
+  - **8730**: Copilot Runtime (backend/server.runtime.ts; doc: 8200): the Mastra agents embedded with MastraAgent.getLocalAgents, one CopilotRuntime per path prefix
+  - **8731**: the Vue quickstart's own server.ts (BuiltInAgent; doc: 8200), quickstart route only
 - Keys: `OPENAI_API_KEY`, `CPK_INTELLIGENCE_API_KEY`. Names in `.env.example`; values in gitignored env files locally and GitHub secrets in CI. Never print or commit them.
 - The doc's ports 5173 / 8200 are overridden. The Mastra agents run inside the runtime process (getLocalAgents): the Shared State page says working memory does not cross getRemoteAgents, so no `mastra dev` server.
 - Page statuses come from the team status doc (2-shared/team-doc, Mastra → Vue Guides), not probes.

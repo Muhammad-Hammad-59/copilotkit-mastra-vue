@@ -4,8 +4,8 @@ import WorkspaceContext from "../components/interact/readonly/WorkspaceContext.v
 </script>
 
 <template>
-  <!-- HARNESS: runtime-url -> harness runtime 8630 (doc: /api/copilotkit). The page shows no backend: "default" = the Mastra quickstart agent (myAgent, backend/server.runtime.ts) -->
-  <CopilotKitProvider runtime-url="http://localhost:8630/api/copilotkit">
+  <!-- HARNESS: runtime-url -> harness runtime 8730 (doc: /api/copilotkit). The page shows no backend: "default" = the Mastra quickstart agent (myAgent, backend/server.runtime.ts) -->
+  <CopilotKitProvider runtime-url="http://localhost:8730/api/copilotkit">
     <WorkspaceContext />
     <CopilotChat />
   </CopilotKitProvider>

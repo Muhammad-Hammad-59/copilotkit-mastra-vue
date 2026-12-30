@@ -11,9 +11,9 @@ import "@copilotkit/vue/styles.css";
 
 <template>
   <!-- HARNESS: doc runtime-url="/api/copilotkit" 404s on Vite and the page shows no runtime; the Headless Threads
-       page's Intelligence runtime on 8630 /threads (backend/server.runtime.ts) registers "support". -->
+       page's Intelligence runtime on 8730 /threads (backend/server.runtime.ts) registers "support". -->
   <CopilotKitProvider
-    runtime-url="http://localhost:8630/threads/api/copilotkit"
+    runtime-url="http://localhost:8730/threads/api/copilotkit"
     public-license-key="ck_pub_..."
   >
     <CopilotChatConfigurationProvider agent-id="support">

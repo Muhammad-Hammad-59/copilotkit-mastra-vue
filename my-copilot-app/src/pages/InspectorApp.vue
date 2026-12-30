@@ -6,7 +6,7 @@ import "@copilotkit/vue/styles.css";
 </script>
 
 <template>
-  <CopilotKitProvider runtime-url="http://localhost:8630/chat/api/copilotkit">
+  <CopilotKitProvider runtime-url="http://localhost:8730/chat/api/copilotkit">
     <div style="height: 100vh">
       <CopilotChat />
     </div>

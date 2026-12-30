@@ -4,8 +4,8 @@ import SharedWorkspace from "../components/interact/shared-state/SharedWorkspace
 </script>
 
 <template>
-  <!-- HARNESS: runtime-url -> harness runtime 8630 /shared-state (doc: /api/copilotkit, no proxy or runtime shown) -->
-  <CopilotKitProvider runtime-url="http://localhost:8630/shared-state/api/copilotkit">
+  <!-- HARNESS: runtime-url -> harness runtime 8730 /shared-state (doc: /api/copilotkit, no proxy or runtime shown) -->
+  <CopilotKitProvider runtime-url="http://localhost:8730/shared-state/api/copilotkit">
     <SharedWorkspace />
     <CopilotChat agent-id="workspace" />
   </CopilotKitProvider>

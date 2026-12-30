@@ -87,12 +87,12 @@ export const PROJECT: ProjectConfig = {
 
   docBaseUrl: 'https://docs.copilotkit.ai/vue/mastra',
 
-  frontendUrl: process.env.FRONTEND_URL || 'http://localhost:5220',
-  backendUrl: process.env.BACKEND_URL || 'http://localhost:8630',
+  frontendUrl: process.env.FRONTEND_URL || 'http://localhost:5320',
+  backendUrl: process.env.BACKEND_URL || 'http://localhost:8730',
   backendHealthPath: '/api/copilotkit/info',
 
-  frontendStartCmd: './start-all.sh   (Vite on 5220, quickstart server.ts on 8631)',
-  backendStartCmd: './start-all.sh   (Copilot Runtime with the embedded Mastra agents on 8630)',
+  frontendStartCmd: './start-all.sh   (Vite on 5320, quickstart server.ts on 8731)',
+  backendStartCmd: './start-all.sh   (Copilot Runtime with the embedded Mastra agents on 8730)',
 
   demoSuffix: '',
 

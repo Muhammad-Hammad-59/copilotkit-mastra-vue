@@ -4,8 +4,8 @@ Docs under test: https://docs.copilotkit.ai/vue/mastra. One route per doc page, 
 
 | Port | What |
 |---|---|
-| 5220 | Vite (`my-copilot-app/`, one root per doc page in `src/App.vue`; doc: 5173) |
-| 8630 | Copilot Runtime (`backend/server.runtime.ts`; doc: 8200): the Mastra agents of `backend/src/mastra`, embedded with `MastraAgent.getLocalAgents`, one CopilotRuntime per path prefix |
-| 8631 | The Vue quickstart's own `my-copilot-app/server.ts` (BuiltInAgent), quickstart route only |
+| 5320 | Vite (`my-copilot-app/`, one root per doc page in `src/App.vue`; doc: 5173) |
+| 8730 | Copilot Runtime (`backend/server.runtime.ts`; doc: 8200): the Mastra agents of `backend/src/mastra`, embedded with `MastraAgent.getLocalAgents`, one CopilotRuntime per path prefix |
+| 8731 | The Vue quickstart's own `my-copilot-app/server.ts` (BuiltInAgent), quickstart route only |
 
 Setup: `npm install` in `my-copilot-app/`, `backend/` and `autorecorder/`; keys in `backend/.env` and `backend/.env.intelligence` (names in `.env.example`); then `bash start-all.sh`.

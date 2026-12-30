@@ -6,8 +6,8 @@ import StarterSuggestions from "../components/chat/StarterSuggestions.vue";
 </script>
 
 <template>
-  <!-- HARNESS: doc runtime-url="/api/copilotkit" 404s on Vite (no proxy); harness runtime 8630 /chat registers "my-agent" (never registered on the page) -->
-  <CopilotKitProvider runtime-url="http://localhost:8630/chat/api/copilotkit">
+  <!-- HARNESS: doc runtime-url="/api/copilotkit" 404s on Vite (no proxy); harness runtime 8730 /chat registers "my-agent" (never registered on the page) -->
+  <CopilotKitProvider runtime-url="http://localhost:8730/chat/api/copilotkit">
     <StarterSuggestions />
     <CopilotChat agent-id="my-agent" />
   </CopilotKitProvider>

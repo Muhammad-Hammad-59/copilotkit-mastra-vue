@@ -4,8 +4,8 @@ import Canvas from "../components/interact/rendering/Canvas.vue"; // CHANGED: pa
 </script>
 
 <template>
-  <!-- CHANGED: runtime-url -> harness runtime 8630 /shared-state (doc: /api/copilotkit). The page shows no backend and says "the same agent" as Shared State (linked), so this uses the Shared State page's sharedStateReadWriteAgent -->
-  <CopilotKitProvider runtime-url="http://localhost:8630/shared-state/api/copilotkit">
+  <!-- CHANGED: runtime-url -> harness runtime 8730 /shared-state (doc: /api/copilotkit). The page shows no backend and says "the same agent" as Shared State (linked), so this uses the Shared State page's sharedStateReadWriteAgent -->
+  <CopilotKitProvider runtime-url="http://localhost:8730/shared-state/api/copilotkit">
     <div class="app-shell">
       <Canvas />
       <CopilotChat />

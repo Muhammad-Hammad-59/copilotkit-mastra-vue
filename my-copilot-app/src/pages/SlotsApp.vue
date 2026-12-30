@@ -11,8 +11,8 @@ const q = new URLSearchParams(location.search);
 </script>
 
 <template>
-  <!-- HARNESS: harness runtime 8630 /chat ("default" -> the Mastra quickstart agent) -->
-  <CopilotKitProvider runtime-url="http://localhost:8630/chat/api/copilotkit">
+  <!-- HARNESS: harness runtime 8730 /chat ("default" -> the Mastra quickstart agent) -->
+  <CopilotKitProvider runtime-url="http://localhost:8730/chat/api/copilotkit">
     <div style="height: 100vh">
       <SupportChat v-if="q.has('assistant')" />
       <SupportChatDisclaimer v-else-if="q.has('disclaimer')" />

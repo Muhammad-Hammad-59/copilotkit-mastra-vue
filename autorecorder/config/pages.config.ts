@@ -1,8 +1,8 @@
 /**
  * One entry per tested doc page of https://docs.copilotkit.ai/vue/mastra, in the order the clips are numbered.
  * docUrl, demoUrl and the filename are derived from project.config.ts.
- * One Vite app (5220), one root per route (my-copilot-app/src/App.vue). Quickstart: its own server.ts verbatim
- * (BuiltInAgent, 8631). Other pages: backend/server.runtime.ts (8630), the Mastra agents of backend/src/mastra
+ * One Vite app (5320), one root per route (my-copilot-app/src/App.vue). Quickstart: its own server.ts verbatim
+ * (BuiltInAgent, 8731). Other pages: backend/server.runtime.ts (8730), the Mastra agents of backend/src/mastra
  * embedded with MastraAgent.getLocalAgents, one CopilotRuntime per path prefix.
  * Pages are grouped in pages-chat.ts, pages-genui.ts and pages-interact.ts (id = assignment.json pages[].id,
  * route = App.vue route).

@@ -4,8 +4,8 @@ import { CopilotChat, CopilotKitProvider } from "@copilotkit/vue/v2";
 </script>
 
 <template>
-  <!-- HARNESS: runtime-url -> harness runtime 8630 /subagents (subagentsSupervisorAgent from the page, "subagents" alias) -->
-  <CopilotKitProvider runtime-url="http://localhost:8630/subagents/api/copilotkit">
+  <!-- HARNESS: runtime-url -> harness runtime 8730 /subagents (subagentsSupervisorAgent from the page, "subagents" alias) -->
+  <CopilotKitProvider runtime-url="http://localhost:8730/subagents/api/copilotkit">
     <CopilotChat />
   </CopilotKitProvider>
 </template>

@@ -5,8 +5,8 @@ import MeetingApproval from "../components/interact/hitl/MeetingApproval.vue";
 </script>
 
 <template>
-  <!-- HARNESS: runtime-url -> harness runtime 8630 /hitl ("useHumanInTheLoop: nothing to wire on the agent": the Mastra quickstart agent) -->
-  <CopilotKitProvider runtime-url="http://localhost:8630/hitl/api/copilotkit">
+  <!-- HARNESS: runtime-url -> harness runtime 8730 /hitl ("useHumanInTheLoop: nothing to wire on the agent": the Mastra quickstart agent) -->
+  <CopilotKitProvider runtime-url="http://localhost:8730/hitl/api/copilotkit">
     <MeetingApproval />
     <CopilotChat />
   </CopilotKitProvider>
